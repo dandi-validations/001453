@@ -1,0 +1,66 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:14:29,130 [    INFO] Validating 37 files
+2026-12-18 13:14:38,659 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:39,769 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:40,003 [    INFO] [1/37] sub-12/sub-12_ses-20230614T171042_behavior.nwb: OK
+2026-12-18 13:14:40,013 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:40,437 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:40,439 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:40,468 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:40,610 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:40,624 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:14:41,378 [    INFO] [2/37] sub-4/sub-4_ses-20231031T155000_behavior.nwb: OK
+2026-12-18 13:14:41,440 [    INFO] [3/37] sub-5/sub-5_ses-20230620T112123_behavior.nwb: OK
+2026-12-18 13:14:41,723 [    INFO] [4/37] sub-5/sub-5_ses-20231031T155836_behavior.nwb: OK
+2026-12-18 13:14:41,766 [    INFO] [5/37] sub-2/sub-2_ses-20231031T154756_behavior.nwb: OK
+2026-12-18 13:14:41,908 [    INFO] [6/37] sub-17/sub-17_ses-20230725T175210_behavior.nwb: OK
+2026-12-18 13:14:42,011 [    INFO] [7/37] sub-19/sub-19_ses-20230725T175242_behavior.nwb: OK
+2026-12-18 13:14:42,787 [    INFO] [8/37] sub-4/sub-4_ses-20230620T111609_behavior.nwb: OK
+2026-12-18 13:14:44,675 [    INFO] [9/37] sub-16/sub-16_ses-20230725T175146_behavior.nwb: OK
+2026-12-18 13:14:44,905 [    INFO] [10/37] sub-7/sub-7_ses-20230614T161540_behavior.nwb: OK
+2026-12-18 13:14:46,082 [    INFO] [11/37] sub-23/sub-23_ses-20230725T175602_behavior.nwb: OK
+2026-12-18 13:14:46,270 [    INFO] [12/37] sub-13/sub-13_ses-20230615T105805_behavior.nwb: OK
+2026-12-18 13:14:46,445 [    INFO] [13/37] sub-0/sub-0_ses-20231031T135510_behavior.nwb: OK
+2026-12-18 13:14:48,926 [    INFO] [14/37] sub-7/sub-7_ses-20240521T143306_behavior.nwb: OK
+2026-12-18 13:14:50,668 [    INFO] [15/37] sub-11/sub-11_ses-20230620T111855_behavior.nwb: OK
+2026-12-18 13:14:55,514 [    INFO] [16/37] sub-2/sub-2_ses-20230615T105722_behavior.nwb: OK
+2026-12-18 13:14:59,382 [    INFO] [17/37] sub-3/sub-3_ses-20231031T154851_behavior.nwb: OK
+2026-12-18 13:14:59,489 [    INFO] [18/37] sub-10/sub-10_ses-20230620T111637_behavior.nwb: OK
+2026-12-18 13:14:59,493 [    INFO] [19/37] sub-1/sub-1_ses-20231031T135558_behavior.nwb: OK
+2026-12-18 13:14:59,587 [    INFO] [20/37] sub-11/sub-11_ses-20240522T002407_behavior.nwb: OK
+2026-12-18 13:14:59,757 [    INFO] [21/37] sub-1/sub-1_ses-20230614T163157_behavior.nwb: OK
+2026-12-18 13:14:59,778 [    INFO] [22/37] sub-0/sub-0_ses-20230620T110854_behavior.nwb: OK
+2026-12-18 13:15:00,069 [    INFO] [23/37] sub-3/sub-3_ses-20230615T105740_behavior.nwb: OK
+2026-12-18 13:15:03,135 [    INFO] [24/37] sub-6/sub-6_ses-20240521T130712_behavior.nwb: OK
+2026-12-18 13:15:03,316 [    INFO] [25/37] sub-20/sub-20_ses-20230725T175523_behavior.nwb: OK
+2026-12-18 13:15:03,519 [    INFO] [26/37] sub-18/sub-18_ses-20230725T175221_behavior.nwb: OK
+2026-12-18 13:15:03,615 [    INFO] [27/37] sub-24/sub-24_ses-20230725T175621_behavior.nwb: OK
+2026-12-18 13:15:03,815 [    INFO] [28/37] sub-15/sub-15_ses-20230620T111927_behavior.nwb: OK
+2026-12-18 13:15:03,920 [    INFO] [29/37] sub-8/sub-8_ses-20230615T105749_behavior.nwb: OK
+2026-12-18 13:15:03,942 [    INFO] [30/37] sub-10/sub-10_ses-20240503T190631_behavior.nwb: OK
+2026-12-18 13:15:05,386 [    INFO] [31/37] sub-6/sub-6_ses-20230614T161531_behavior.nwb: OK
+2026-12-18 13:15:07,289 [    INFO] [32/37] sub-22/sub-22_ses-20230725T175547_behavior.nwb: OK
+2026-12-18 13:15:07,406 [    INFO] [33/37] sub-8/sub-8_ses-20240521T163107_behavior.nwb: OK
+2026-12-18 13:15:07,551 [    INFO] [34/37] sub-14/sub-14_ses-20230614T161558_behavior.nwb: OK
+2026-12-18 13:15:08,518 [    INFO] [35/37] sub-9/sub-9_ses-20230615T105755_behavior.nwb: OK
+2026-12-18 13:15:08,729 [    INFO] [36/37] sub-21/sub-21_ses-20230725T175536_behavior.nwb: OK
+2026-12-18 13:15:09,635 [    INFO] [37/37] sub-9/sub-9_ses-20240503T171307_behavior.nwb: OK
+2026-12-18 13:15:10,896 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 37
+By severity:
+  INFO: 37
+By validator:
+  dandi: 37
+By standard:
+  DANDI-LAYOUT: 37
+2026-12-18 13:15:10,897 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.14.27Z-3816.log
+2026-12-18 13:15:11,570 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.15.11Z-13606.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
